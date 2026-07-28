@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">WareHub WMS</string>
-    <style name="Theme.WareHubWms" parent="android:Theme.Material.Light.NoActionBar"/>
-    <style name="Theme.WareHubWms.SplashScreen" parent="Theme.SplashScreen">
-        <item name="windowSplashScreenBackground">#0C447C</item>
-        <item name="postSplashScreenTheme">@style/Theme.WareHubWms</item>
-    </style>
-</resources>
