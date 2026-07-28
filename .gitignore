@@ -1,0 +1,14 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+
+# Gradle wrapper jar (download via `gradle wrapper`)
+gradle/wrapper/gradle-wrapper.jar

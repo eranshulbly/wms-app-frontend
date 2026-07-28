@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Base theme: no action bar (Compose owns the full window).
+        Compose's MaterialTheme drives all colors and typography.
+    -->
+    <style name="Theme.WareHubWms" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!--
+        Splash screen theme — shown by the OS before setContent() is ready.
+        windowSplashScreenBackground matches WareHubNavy (#0C447C).
+        postSplashScreenTheme switches to the main theme after the splash.
+    -->
+    <style name="Theme.WareHubWms.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0C447C</item>
+        <item name="postSplashScreenTheme">@style/Theme.WareHubWms</item>
+    </style>
+</resources>

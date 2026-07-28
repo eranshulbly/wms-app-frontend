@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.warehub.wms.app-mergeDebugResources-71:/values-port/values-port.xml",
+            "map": [
+                {
+                    "source": "/Users/anshulagarwal/.gradle/caches/8.13/transforms/1a2db1a138721f6cf0559da37992689b/transformed/appcompat-1.6.1/res/values-port/values-port.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "55",
+                        "endOffsets": "106"
+                    }
+                }
+            ]
+        }
+    ]
+}
